@@ -1,0 +1,488 @@
+<!DOCTYPE html>
+<html lang="sr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GYROS FANI | Najbolji Giros u Nišu</title>
+    <meta name="description"
+        content="Gyros Fani - Autentični grčki giros, pileće krilca i pohovana piletina. Najbolji ukus Mediterana u Nišu.">
+
+    <!-- Google Fonts -->
+    <link
+        href="https://fonts.googleapis.com/css2?family=Montserrat:wght@800;900&family=Roboto:wght@400;700&display=swap"
+        rel="stylesheet">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header id="main-header">
+        <div class="container">
+            <a href="#" class="logo">
+                <img src="gyros-fani-logo.png" alt="Gyros Fani Logo">
+            </a>
+
+            <nav id="nav-menu">
+                <ul>
+                    <li><a href="#hero">Početna</a></li>
+                    <li><a href="#menu">Meni</a></li>
+                    <li><a href="#delivery">Dostava</a></li>
+                    <li><a href="#featured">Izdvojeno</a></li>
+                    <li><a href="#contact">Kontakt</a></li>
+                </ul>
+            </nav>
+
+            <div class="hamburger" id="hamburger">
+                <i class="fas fa-bars"></i>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero fade-in" id="hero">
+        <div class="container">
+            <h1>MEDITERANSKI<br>UKUS</h1>
+            <p>Najbolji giros u Nišu. Sveži sastojci, pravi recepti i ukus koji vas odvodi na grčke obale.</p>
+            <a href="#menu" class="btn">Naš Meni</a>
+        </div>
+    </section>
+
+    <!-- Menu Section -->
+    <section class="menu fade-in" id="menu">
+        <div class="container">
+            <h2>Naš Meni</h2>
+
+            <div class="menu-filters">
+                <button class="filter-btn active" data-filter="all">Sve</button>
+                <button class="filter-btn" data-filter="giros">Giros</button>
+                <button class="filter-btn" data-filter="piletina">Piletina</button>
+                <button class="filter-btn" data-filter="prilozi">Prilozi</button>
+                <button class="filter-btn" data-filter="pica">Pića</button>
+            </div>
+
+            <div class="menu-grid" id="menu-grid">
+                <!-- Giros -->
+                <div class="menu-card" data-category="giros">
+                    <img src="img/pileci-giros-mali.webp" alt="Pileći Giros Mali" class="menu-img" loading="lazy">
+                    <div class="menu-content">
+                        <h3 class="menu-title">Pileći Giros Mali</h3>
+                        <p class="menu-desc">Sočan pileći giros sa svežim povrćem.</p>
+                    </div>
+                </div>
+                <div class="menu-card" data-category="giros">
+                    <img src="img/pileci-giros-standard.webp" alt="Pileći Giros Standard" class="menu-img" loading="lazy">
+                    <div class="menu-content">
+                        <h3 class="menu-title">Pileći Giros Standard</h3>
+                        <p class="menu-desc">Klasična porcija pilećeg girosa.</p>
+                    </div>
+                </div>
+                <div class="menu-card" data-category="giros">
+                    <img src="img/pileci-giros-xxl.webp" alt="Pileći Giros XXL" class="menu-img" loading="lazy">
+                    <div class="menu-content">
+                        <h3 class="menu-title">Pileći Giros XXL</h3>
+                        <p class="menu-desc">Obimna porcija za prave gladne.</p>
+                    </div>
+                </div>
+                <div class="menu-card" data-category="giros">
+                    <img src="img/svinjski-giros-mali.webp" alt="Svinjski Giros Mali" class="menu-img" loading="lazy">
+                    <div class="menu-content">
+                        <h3 class="menu-title">Svinjski Giros Mali</h3>
+                        <p class="menu-desc">Sočan svinjski giros sa začinima.</p>
+                    </div>
+                </div>
+                <div class="menu-card" data-category="giros">
+                    <img src="img/svinjski-giros-standard.webp" alt="Svinjski Giros Standard" class="menu-img" loading="lazy">
+                    <div class="menu-content">
+                        <h3 class="menu-title">Svinjski Giros Standard</h3>
+                        <p class="menu-desc">Klasična porcija svinjskog girosa.</p>
+                    </div>
+                </div>
+                <div class="menu-card" data-category="giros">
+                    <img src="img/svinjski-giros-xxl.webp" alt="Svinjski Giros XXL" class="menu-img" loading="lazy">
+                    <div class="menu-content">
+                        <h3 class="menu-title">Svinjski Giros XXL</h3>
+                        <p class="menu-desc">Velika porcija svinjskog girosa.</p>
+                    </div>
+                </div>
+                <div class="menu-card" data-category="giros">
+                    <img src="img/mesani-giros-mali.webp" alt="Mesani Giros Mali" class="menu-img" loading="lazy">
+                    <div class="menu-content">
+                        <h3 class="menu-title">Mesani Giros Mali</h3>
+                        <p class="menu-desc">Kombinacija pilećeg i svinjskog mesa.</p>
+                    </div>
+                </div>
+                <div class="menu-card" data-category="giros">
+                    <img src="img/mesani-giros-standard.webp" alt="Mesani Giros Standard" class="menu-img" loading="lazy">
+                    <div class="menu-content">
+                        <h3 class="menu-title">Mesani Giros Standard</h3>
+                        <p class="menu-desc">Najbolja kombinacija mesa.</p>
+                    </div>
+                </div>
+                <div class="menu-card" data-category="giros">
+                    <img src="img/mesani-giros-xxl.webp" alt="Mesani Giros XXL" class="menu-img" loading="lazy">
+                    <div class="menu-content">
+                        <h3 class="menu-title">Mesani Giros XXL</h3>
+                        <p class="menu-desc">Najveća porcija mesanog girosa.</p>
+                    </div>
+                </div>
+
+                <!-- Piletina -->
+                <div class="menu-card" data-category="piletina">
+                    <img src="img/pileca-krilca-500-grama.webp" alt="Pileća Krilca 500g" class="menu-img" loading="lazy">
+                    <div class="menu-content">
+                        <h3 class="menu-title">Pileća Krilca 500g</h3>
+                        <p class="menu-desc">Hrskava i sočna pileća krilca.</p>
+                    </div>
+                </div>
+                <div class="menu-card" data-category="piletina">
+                    <img src="img/hrskava-socna-pileca-krilca.webp" alt="Hrskava Sočna Pileća Krilca" class="menu-img" loading="lazy">
+                    <div class="menu-content">
+                        <h3 class="menu-title">Hrskava Sočna Pileća Krilca</h3>
+                        <p class="menu-desc">Specijalno pripremljena krilca.</p>
+                    </div>
+                </div>
+                <div class="menu-card" data-category="piletina">
+                    <img src="img/pohovana-piletina-obrok.webp" alt="Pohovana Piletina Obrok" class="menu-img" loading="lazy">
+                    <div class="menu-content">
+                        <h3 class="menu-title">Pohovana Piletina Obrok</h3>
+                        <p class="menu-desc">Kompletan obrok sa pohovanom piletinom.</p>
+                    </div>
+                </div>
+                <div class="menu-card" data-category="piletina">
+                    <img src="img/domaca-kobasica-u-porciji-200-grama.webp" alt="Domaća Kobasica 200g" class="menu-img" loading="lazy">
+                    <div class="menu-content">
+                        <h3 class="menu-title">Domaća Kobasica 200g</h3>
+                        <p class="menu-desc">Tradicionalna domaća kobasica.</p>
+                    </div>
+                </div>
+                <div class="menu-card" data-category="piletina">
+                    <img src="img/fani-omlet.webp" alt="Fani Omlet" class="menu-img" loading="lazy">
+                    <div class="menu-content">
+                        <h3 class="menu-title">Fani Omlet</h3>
+                        <p class="menu-desc">Sveži domaći omlet.</p>
+                    </div>
+                </div>
+
+                <!-- Prilozi -->
+                <div class="menu-card" data-category="prilozi">
+                    <img src="img/pomfrit-mali.webp" alt="Pomfrit Mali" class="menu-img" loading="lazy">
+                    <div class="menu-content">
+                        <h3 class="menu-title">Pomfrit Mali</h3>
+                        <p class="menu-desc">Hrskavi pomfrit.</p>
+                    </div>
+                </div>
+                <div class="menu-card" data-category="prilozi">
+                    <img src="img/pomfrit-veliki.webp" alt="Pomfrit Veliki" class="menu-img" loading="lazy">
+                    <div class="menu-content">
+                        <h3 class="menu-title">Pomfrit Veliki</h3>
+                        <p class="menu-desc">Velika porcija pomfrita.</p>
+                    </div>
+                </div>
+                <div class="menu-card" data-category="prilozi">
+                    <img src="img/krem-plazma-velike-palacinke.webp" alt="Krem Plazma Velike Palačinke" class="menu-img" loading="lazy">
+                    <div class="menu-content">
+                        <h3 class="menu-title">Krem Plazma Velike Palačinke</h3>
+                        <p class="menu-desc">Slatke palačinke sa kremom.</p>
+                    </div>
+                </div>
+
+                <!-- Pića -->
+                <div class="menu-card" data-category="pica">
+                    <img src="img/coca-cola-0.5l.webp" alt="Coca Cola 0.5l" class="menu-img" loading="lazy">
+                    <div class="menu-content">
+                        <h3 class="menu-title">Coca Cola 0.5l</h3>
+                        <p class="menu-desc">Klasično gazirano piće.</p>
+                    </div>
+                </div>
+                <div class="menu-card" data-category="pica">
+                    <img src="img/fanta-0.5l.webp" alt="Fanta 0.5l" class="menu-img" loading="lazy">
+                    <div class="menu-content">
+                        <h3 class="menu-title">Fanta 0.5l</h3>
+                        <p class="menu-desc">Narandžasto gazirano piće.</p>
+                    </div>
+                </div>
+                <div class="menu-card" data-category="pica">
+                    <img src="img/sprite-0.5l.webp" alt="Sprite 0.5l" class="menu-img" loading="lazy">
+                    <div class="menu-content">
+                        <h3 class="menu-title">Sprite 0.5l</h3>
+                        <p class="menu-desc">Limunsko gazirano piće.</p>
+                    </div>
+                </div>
+                <div class="menu-card" data-category="pica">
+                    <img src="img/schweppes-bitter-lemon-0.5l.webp" alt="Schweppes Bitter Lemon 0.5l" class="menu-img" loading="lazy">
+                    <div class="menu-content">
+                        <h3 class="menu-title">Schweppes Bitter Lemon 0.5l</h3>
+                        <p class="menu-desc">Osvežavajuće gazirano piće.</p>
+                    </div>
+                </div>
+                <div class="menu-card" data-category="pica">
+                    <img src="img/rosa-0.5l.webp" alt="Rosa 0.5l" class="menu-img" loading="lazy">
+                    <div class="menu-content">
+                        <h3 class="menu-title">Rosa 0.5l</h3>
+                        <p class="menu-desc">Prirodno mineralna voda.</p>
+                    </div>
+                </div>
+                <div class="menu-card" data-category="pica">
+                    <img src="img/next-joy-narandza-0.5l.webp" alt="Next Joy Narandža 0.5l" class="menu-img" loading="lazy">
+                    <div class="menu-content">
+                        <h3 class="menu-title">Next Joy Narandža 0.5l</h3>
+                        <p class="menu-desc">Sok od narandže.</p>
+                    </div>
+                </div>
+                <div class="menu-card" data-category="pica">
+                    <img src="img/ultra-energy-0.25l.webp" alt="Ultra Energy 0.25l" class="menu-img" loading="lazy">
+                    <div class="menu-content">
+                        <h3 class="menu-title">Ultra Energy 0.25l</h3>
+                        <p class="menu-desc">Energetsko piće.</p>
+                    </div>
+                </div>
+
+                <!-- Akcije -->
+                <div class="menu-card" data-category="giros">
+                    <img src="img/fany-akcija.webp" alt="Fany Akcija" class="menu-img" loading="lazy">
+                    <div class="menu-content">
+                        <h3 class="menu-title">Fany Akcija</h3>
+                        <p class="menu-desc">Specijalna ponuda za naša klijente.</p>
+                    </div>
+                </div>
+                <div class="menu-card" data-category="giros">
+                    <img src="img/fany-akcija---pileci-giros-i-palacinka.webp" alt="Fany Akcija - Pileći Giros i Palačinka" class="menu-img" loading="lazy">
+                    <div class="menu-content">
+                        <h3 class="menu-title">Fany Akcija - Pileći Giros i Palačinka</h3>
+                        <p class="menu-desc">Pileći giros sa slatkom palačinkom.</p>
+                    </div>
+                </div>
+                <div class="menu-card" data-category="giros">
+                    <img src="img/fany-akcija---mesani-giros-i-palacinka.webp" alt="Fany Akcija - Mesani Giros i Palačinka" class="menu-img" loading="lazy">
+                    <div class="menu-content">
+                        <h3 class="menu-title">Fany Akcija - Mesani Giros i Palačinka</h3>
+                        <p class="menu-desc">Mesani giros sa slatkom palačinkom.</p>
+                    </div>
+                </div>
+                <div class="menu-card" data-category="giros">
+                    <img src="img/fany-akcija-xl-svinjski.webp" alt="Fany Akcija XL Svinjski" class="menu-img" loading="lazy">
+                    <div class="menu-content">
+                        <h3 class="menu-title">Fany Akcija XL Svinjski</h3>
+                        <p class="menu-desc">XL porcija svinjskog girosa.</p>
+                    </div>
+                </div>
+                <div class="menu-card" data-category="giros">
+                    <img src="img/pileci-giros-standard-+-coca-cola-0.5l.webp" alt="Pileći Giros Standard + Coca Cola 0.5l" class="menu-img" loading="lazy">
+                    <div class="menu-content">
+                        <h3 class="menu-title">Pileći Giros Standard + Coca Cola 0.5l</h3>
+                        <p class="menu-desc">Pileći giros sa pićem.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Delivery Section -->
+    <section class="delivery fade-in" id="delivery">
+        <div class="container">
+            <h2>Naručite Dostavu</h2>
+            <p>Sveži giros stiže vruć na Vašu adresu.</p>
+            <div class="delivery-grid">
+                <a href="https://wolt.com/sr/srb/nis/restaurant/gyros-fani" target="_blank" class="btn-delivery wolt-bg">
+                    <i class="fas fa-motorcycle"></i> Naruči na Wolt-u
+                </a>
+                <a href="https://glovoapp.com/sr/rs/nis/stores/gyros-fani-nis" target="_blank" class="btn-delivery glovo-bg">
+                    <i class="fas fa-motorcycle"></i> Naruči na Glovo-u
+                </a>
+                <a href="https://misterd.rs/place/gyros-fani-dostava" target="_blank" class="btn-delivery misterd-bg">
+                    <i class="fas fa-motorcycle"></i> Naruči na MisterD
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Featured Section -->
+    <section class="featured fade-in" id="featured">
+        <div class="container">
+            <h2>Izdvojeno</h2>
+            <div class="featured-grid">
+                <div class="featured-item">
+                    <img src="img/fany-akcija---pileci-giros-i-palacinka.webp" alt="Fany Akcija - Pileći Giros i Palačinka" class="featured-img">
+                    <div class="featured-content">
+                        <h3>Fany Akcija - Pileći Giros i Palačinka</h3>
+                        <p>Perfektna kombinacija slanog i slatkog u jednoj porciji.</p>
+                        <a href="#menu" class="btn">Naruči Odmah</a>
+                    </div>
+                </div>
+                <div class="featured-item">
+                    <img src="img/pileci-giros-xxl.webp" alt="Pileći Giros XXL" class="featured-img">
+                    <div class="featured-content">
+                        <h3>Pileći Giros XXL</h3>
+                        <p>Najveća porcija pilećeg girosa za prave ljubitelje.</p>
+                        <a href="#menu" class="btn">Probaj</a>
+                    </div>
+                </div>
+                <div class="featured-item">
+                    <img src="img/hrskava-socna-pileca-krilca.webp" alt="Hrskava Sočna Pileća Krilca" class="featured-img">
+                    <div class="featured-content">
+                        <h3>Hrskava Sočna Pileća Krilca</h3>
+                        <p>Specijalno pripremljena krilca koja se tope u ustima.</p>
+                        <a href="#menu" class="btn">Naruči</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact fade-in" id="contact">
+        <div class="container">
+            <div class="contact-container">
+                <div class="contact-info">
+                    <h2>Kontakt & Lokacija</h2>
+                    <p style="margin-bottom: 3rem;">Najbolji giros na Bulevaru.</p>
+
+                    <div>
+                        <h3>Adresa</h3>
+                        <p>Bulevar Dr Zorana Đinđića 42a, Niš 18000</p>
+                    </div>
+
+                    <div>
+                        <h3>Telefon</h3>
+                        <p><a href="tel:0614676897" style="color: inherit; text-decoration: none;">061 4676897</a></p>
+                    </div>
+
+                    <div>
+                        <h3>Radno Vreme</h3>
+                        <p>Ponedeljak - Petak: 10:30 - 22:00<br>Subota: 13:30 - 21:30<br>Nedelja: 14:00 - 23:00</p>
+                    </div>
+                </div>
+
+                <div class="map-container">
+                    <iframe
+                        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2902.8!2d21.906728!3d43.3184679!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x4755b15264f621af:0x26b3a1b7684247af!2sGyros+Fani!5e0!3m2!1sen!2srs!4v1700000000000"
+                        width="100%" height="100%" style="border:0;" allowfullscreen="" loading="lazy">
+                    </iframe>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-grid">
+                <div>
+                    <a href="#" class="logo">
+                        <img src="gyros-fani-logo.png" alt="Gyros Fani Logo">
+                    </a>
+                    <p style="margin-top: 1.5rem;">Autentičan ukus Mediterana u srcu Niša.</p>
+                    <div class="social-links">
+                        <!-- No social media links available -->
+                    </div>
+                </div>
+
+                <div>
+                    <h3>Navigacija</h3>
+                    <ul class="footer-links">
+                        <li><a href="#hero">Početna</a></li>
+                        <li><a href="#menu">Meni</a></li>
+                        <li><a href="#featured">Izdvojeno</a></li>
+                        <li><a href="#contact">Kontakt</a></li>
+                    </ul>
+                </div>
+
+                <div>
+                    <h3>Dostava</h3>
+                    <ul class="footer-links">
+                        <li><a href="https://wolt.com/sr/srb/nis/restaurant/gyros-fani" target="_blank">Wolt</a></li>
+                        <li><a href="https://glovoapp.com/sr/rs/nis/stores/gyros-fani-nis" target="_blank">Glovo</a></li>
+                        <li><a href="https://misterd.rs/place/gyros-fani-dostava" target="_blank">MisterD</a></li>
+                    </ul>
+                </div>
+            </div>
+
+            <div style="text-align: center; color: #444; font-size: 13px; margin-top: 3rem;">
+                &copy; 2026 GYROS FANI. Sva prava zadržana.<br>
+                <div style="margin-top: 10px; opacity: 0.8;">
+                    Napravio <a href="https://amplifybusiness.pro" target="_blank"
+                        style="color: inherit; text-decoration: none;">amplifybusiness.pro</a> <br>
+                    Instagram: <a href="https://www.instagram.com/pojacajbiznis" target="_blank"
+                        style="color: inherit; text-decoration: none;">instagram.com/pojacajbiznis</a>
+                </div>
+            </div>
+
+
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script>
+        // Sticky Header
+        window.addEventListener('scroll', () => {
+            const header = document.getElementById('main-header');
+            if (window.scrollY > 50) {
+                header.classList.add('scrolled');
+            } else {
+                header.classList.remove('scrolled');
+            }
+        });
+
+        // Mobile Menu
+        const hamburger = document.getElementById('hamburger');
+        const navMenu = document.getElementById('nav-menu').querySelector('ul');
+
+        hamburger.addEventListener('click', () => {
+            navMenu.classList.toggle('active');
+            hamburger.querySelector('i').classList.toggle('fa-bars');
+            hamburger.querySelector('i').classList.toggle('fa-times');
+            document.getElementById('main-header').classList.toggle('menu-active');
+        });
+
+        // Close menu on link click
+        navMenu.querySelectorAll('a').forEach(link => {
+            link.addEventListener('click', () => {
+                navMenu.classList.remove('active');
+                hamburger.querySelector('i').classList.add('fa-bars');
+                hamburger.querySelector('i').classList.remove('fa-times');
+                document.getElementById('main-header').classList.remove('menu-active');
+            });
+        });
+
+        // Filtering
+        const filterBtns = document.querySelectorAll('.filter-btn');
+        const menuItems = document.querySelectorAll('.menu-card');
+
+        filterBtns.forEach(btn => {
+            btn.addEventListener('click', () => {
+                const filter = btn.dataset.filter;
+
+                filterBtns.forEach(b => b.classList.remove('active'));
+                btn.classList.add('active');
+
+                menuItems.forEach(item => {
+                    if (filter === 'all' || item.dataset.category === filter) {
+                        item.style.display = 'block';
+                    } else {
+                        item.style.display = 'none';
+                    }
+                });
+            });
+        });
+
+        // Animations
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('appear');
+                }
+            });
+        }, { threshold: 0.1 });
+
+        document.querySelectorAll('.fade-in').forEach(sec => observer.observe(sec));
+    </script>
+</body>
+
+</html>

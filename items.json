@@ -1,0 +1,248 @@
+{
+    "item_0": {
+        "key": "fany-akcija---pileci-giros-i-palacinka",
+        "name": "Fany akcija - pileći giros i palačinka",
+        "img": "https://imageproxy.wolt.com/menu/menu-images/64465b2dd05ba1f58e6fe729/2332f3f2-fc9f-11ee-93be-def3332ae2b1_pileci_giros.jpg",
+        "desc": ""
+    },
+    "item_1": {
+        "key": "fany-akcija",
+        "name": "Fany akcija",
+        "img": "https://imageproxy.wolt.com/menu/menu-images/64465b2dd05ba1f58e6fe729/4c8191a4-24b0-11ee-a3b5-72fca32070fd_b388de8c_e28b_11ed_88fc_060ae9a883ef_pileci_giros.jpeg",
+        "desc": ""
+    },
+    "item_2": {
+        "key": "pileci-giros-standard-+-coca-cola-0.5l",
+        "name": "Pileći giros standard + Coca Cola 0.5l",
+        "img": "https://imageproxy.wolt.com/menu/menu-images/64465b2dd05ba1f58e6fe729/c27e32ac-e28b-11ed-b4a6-2a2cbfd44a05_pileci_giros.jpeg",
+        "desc": ""
+    },
+    "item_3": {
+        "key": "fany-akcija-xl-svinjski",
+        "name": "Fany Akcija XL Svinjski",
+        "img": "https://imageproxy.wolt.com/assets/6683cb526744c97162ba2347",
+        "desc": ""
+    },
+    "item_4": {
+        "key": "pohovana-piletina-obrok",
+        "name": "Pohovana piletina obrok",
+        "img": "https://imageproxy.wolt.com/assets/66e3f680676a2b2a72ae826f",
+        "desc": ""
+    },
+    "item_5": {
+        "key": "pileci-giros-mali",
+        "name": "Pileći giros mali",
+        "img": "https://imageproxy.wolt.com/menu/menu-images/64465b2dd05ba1f58e6fe729/b388de8c-e28b-11ed-88fc-060ae9a883ef_pileci_giros.jpeg",
+        "desc": ""
+    },
+    "item_6": {
+        "key": "pileci-giros-standard",
+        "name": "Pileći giros standard",
+        "img": "https://imageproxy.wolt.com/menu/menu-images/64465b2dd05ba1f58e6fe729/c27e32ac-e28b-11ed-b4a6-2a2cbfd44a05_pileci_giros.jpeg",
+        "desc": ""
+    },
+    "item_7": {
+        "key": "svinjski-giros-standard",
+        "name": "Svinjski giros standard",
+        "img": "https://imageproxy.wolt.com/menu/menu-images/64465b2dd05ba1f58e6fe729/c27e32ac-e28b-11ed-b4a6-2a2cbfd44a05_pileci_giros.jpeg",
+        "desc": ""
+    },
+    "item_8": {
+        "key": "krem-plazma-velike-palacinke",
+        "name": "Krem plazma velike palačinke",
+        "img": "https://imageproxy.wolt.com/menu/menu-images/64465b2dd05ba1f58e6fe729/93d9987a-8de3-11ee-a3d5-e686564a19aa_img_20231103_164631.jpg",
+        "desc": ""
+    },
+    "item_9": {
+        "key": "svinjski-giros-mali",
+        "name": "Svinjski giros mali",
+        "img": "https://imageproxy.wolt.com/menu/menu-images/64465b2dd05ba1f58e6fe729/b388de8c-e28b-11ed-88fc-060ae9a883ef_pileci_giros.jpeg",
+        "desc": ""
+    },
+    "item_10": {
+        "key": "mesani-giros-standard",
+        "name": "Mešani giros standard",
+        "img": "https://imageproxy.wolt.com/menu/menu-images/64465b2dd05ba1f58e6fe729/c27e32ac-e28b-11ed-b4a6-2a2cbfd44a05_pileci_giros.jpeg",
+        "desc": ""
+    },
+    "item_11": {
+        "key": "fany-akcija---mesani-giros-i-palacinka",
+        "name": "Fany akcija - mešani giros i palačinka",
+        "img": "https://imageproxy.wolt.com/menu/menu-images/64465b2dd05ba1f58e6fe729/2332f3f2-fc9f-11ee-93be-def3332ae2b1_pileci_giros.jpg",
+        "desc": ""
+    },
+    "item_12": {
+        "key": "fany-akcija---pileci-giros-i-palacinka",
+        "name": "Fany akcija - pileći giros i palačinka",
+        "img": "https://imageproxy.wolt.com/menu/menu-images/64465b2dd05ba1f58e6fe729/2332f3f2-fc9f-11ee-93be-def3332ae2b1_pileci_giros.jpg",
+        "desc": ""
+    },
+    "item_13": {
+        "key": "pileci-giros-standard-+-coca-cola-0.5l",
+        "name": "Pileći giros standard + Coca Cola 0.5l",
+        "img": "https://imageproxy.wolt.com/menu/menu-images/64465b2dd05ba1f58e6fe729/c27e32ac-e28b-11ed-b4a6-2a2cbfd44a05_pileci_giros.jpeg",
+        "desc": ""
+    },
+    "item_14": {
+        "key": "fany-akcija---mesani-giros-i-palacinka",
+        "name": "Fany akcija - mešani giros i palačinka",
+        "img": "https://imageproxy.wolt.com/menu/menu-images/64465b2dd05ba1f58e6fe729/2332f3f2-fc9f-11ee-93be-def3332ae2b1_pileci_giros.jpg",
+        "desc": ""
+    },
+    "item_15": {
+        "key": "fani-omlet",
+        "name": "Fani omlet",
+        "img": "https://imageproxy.wolt.com/assets/68e3999684261fa042b8263e",
+        "desc": ""
+    },
+    "item_16": {
+        "key": "domaca-kobasica-u-porciji-200-grama",
+        "name": "Domaća kobasica u porciji 200 grama",
+        "img": "https://imageproxy.wolt.com/assets/67d92d4e1f118e363e62c359",
+        "desc": ""
+    },
+    "item_17": {
+        "key": "fany-akcija",
+        "name": "Fany akcija",
+        "img": "https://imageproxy.wolt.com/menu/menu-images/64465b2dd05ba1f58e6fe729/4c8191a4-24b0-11ee-a3b5-72fca32070fd_b388de8c_e28b_11ed_88fc_060ae9a883ef_pileci_giros.jpeg",
+        "desc": ""
+    },
+    "item_18": {
+        "key": "fany-akcija-xl-svinjski",
+        "name": "Fany Akcija XL Svinjski",
+        "img": "https://imageproxy.wolt.com/assets/6683cb526744c97162ba2347",
+        "desc": ""
+    },
+    "item_19": {
+        "key": "pileci-giros-mali",
+        "name": "Pileći giros mali",
+        "img": "https://imageproxy.wolt.com/menu/menu-images/64465b2dd05ba1f58e6fe729/b388de8c-e28b-11ed-88fc-060ae9a883ef_pileci_giros.jpeg",
+        "desc": ""
+    },
+    "item_20": {
+        "key": "svinjski-giros-mali",
+        "name": "Svinjski giros mali",
+        "img": "https://imageproxy.wolt.com/menu/menu-images/64465b2dd05ba1f58e6fe729/b388de8c-e28b-11ed-88fc-060ae9a883ef_pileci_giros.jpeg",
+        "desc": ""
+    },
+    "item_21": {
+        "key": "mesani-giros-mali",
+        "name": "Mešani giros mali",
+        "img": "https://imageproxy.wolt.com/menu/menu-images/64465b2dd05ba1f58e6fe729/b388de8c-e28b-11ed-88fc-060ae9a883ef_pileci_giros.jpeg",
+        "desc": ""
+    },
+    "item_22": {
+        "key": "pileci-giros-standard",
+        "name": "Pileći giros standard",
+        "img": "https://imageproxy.wolt.com/menu/menu-images/64465b2dd05ba1f58e6fe729/c27e32ac-e28b-11ed-b4a6-2a2cbfd44a05_pileci_giros.jpeg",
+        "desc": ""
+    },
+    "item_23": {
+        "key": "svinjski-giros-standard",
+        "name": "Svinjski giros standard",
+        "img": "https://imageproxy.wolt.com/menu/menu-images/64465b2dd05ba1f58e6fe729/c27e32ac-e28b-11ed-b4a6-2a2cbfd44a05_pileci_giros.jpeg",
+        "desc": ""
+    },
+    "item_24": {
+        "key": "mesani-giros-standard",
+        "name": "Mešani giros standard",
+        "img": "https://imageproxy.wolt.com/menu/menu-images/64465b2dd05ba1f58e6fe729/c27e32ac-e28b-11ed-b4a6-2a2cbfd44a05_pileci_giros.jpeg",
+        "desc": ""
+    },
+    "item_25": {
+        "key": "pileci-giros-xxl",
+        "name": "Pileći giros XXL",
+        "img": "https://imageproxy.wolt.com/menu/menu-images/64465b2dd05ba1f58e6fe729/e041ae40-e28b-11ed-8d0f-da69e7b2c04a_xxl_porcija.jpeg",
+        "desc": ""
+    },
+    "item_26": {
+        "key": "svinjski-giros-xxl",
+        "name": "Svinjski giros XXL",
+        "img": "https://imageproxy.wolt.com/menu/menu-images/64465b2dd05ba1f58e6fe729/e041ae40-e28b-11ed-8d0f-da69e7b2c04a_xxl_porcija.jpeg",
+        "desc": ""
+    },
+    "item_27": {
+        "key": "mesani-giros-xxl",
+        "name": "Mešani giros XXL",
+        "img": "https://imageproxy.wolt.com/menu/menu-images/64465b2dd05ba1f58e6fe729/e041ae40-e28b-11ed-8d0f-da69e7b2c04a_xxl_porcija.jpeg",
+        "desc": ""
+    },
+    "item_28": {
+        "key": "pohovana-piletina-obrok",
+        "name": "Pohovana piletina obrok",
+        "img": "https://imageproxy.wolt.com/assets/66e3f680676a2b2a72ae826f",
+        "desc": ""
+    },
+    "item_29": {
+        "key": "krem-plazma-velike-palacinke",
+        "name": "Krem plazma velike palačinke",
+        "img": "https://imageproxy.wolt.com/menu/menu-images/64465b2dd05ba1f58e6fe729/93d9987a-8de3-11ee-a3d5-e686564a19aa_img_20231103_164631.jpg",
+        "desc": ""
+    },
+    "item_30": {
+        "key": "pileca-krilca-500-grama",
+        "name": "Pileća krilca 500 grama",
+        "img": "https://imageproxy.wolt.com/menu/menu-images/64465b2dd05ba1f58e6fe729/4bc12650-e28c-11ed-9de5-02627031de74_krilca.jpeg",
+        "desc": ""
+    },
+    "item_31": {
+        "key": "hrskava-socna-pileca-krilca",
+        "name": "Hrskava sočna pileća krilca",
+        "img": "https://imageproxy.wolt.com/menu/menu-images/64465b2dd05ba1f58e6fe729/5575eb86-e28c-11ed-8e27-4e4437a545fa_krilca.jpeg",
+        "desc": ""
+    },
+    "item_32": {
+        "key": "pomfrit-mali",
+        "name": "Pomfrit mali",
+        "img": "https://imageproxy.wolt.com/menu/menu-images/64465b2dd05ba1f58e6fe729/666abdf4-e28c-11ed-bb68-a2ea3c6f6cd6_pomfrit.jpeg",
+        "desc": ""
+    },
+    "item_33": {
+        "key": "pomfrit-veliki",
+        "name": "Pomfrit veliki",
+        "img": "https://imageproxy.wolt.com/menu/menu-images/64465b2dd05ba1f58e6fe729/666abdf4-e28c-11ed-bb68-a2ea3c6f6cd6_pomfrit.jpeg",
+        "desc": ""
+    },
+    "item_34": {
+        "key": "coca-cola-0.5l",
+        "name": "Coca Cola 0.5l",
+        "img": "https://imageproxy.wolt.com/menu/menu-images/64465b2dd05ba1f58e6fe729/c1b6ff1a-e28c-11ed-958e-1217258e8455_8855861887006.jpeg",
+        "desc": ""
+    },
+    "item_35": {
+        "key": "sprite-0.5l",
+        "name": "Sprite 0.5l",
+        "img": "https://imageproxy.wolt.com/menu/menu-images/64465b2dd05ba1f58e6fe729/b05978b0-e28c-11ed-beb3-02627031de74_gazirani_sok_sprite_0_5l__1_.jpeg",
+        "desc": ""
+    },
+    "item_36": {
+        "key": "fanta-0.5l",
+        "name": "Fanta 0.5l",
+        "img": "https://imageproxy.wolt.com/menu/menu-images/64465b2dd05ba1f58e6fe729/cb0b918e-e28c-11ed-994d-dec78a87307d_8844324995102.jpeg",
+        "desc": ""
+    },
+    "item_37": {
+        "key": "rosa-0.5l",
+        "name": "Rosa 0.5l",
+        "img": "https://imageproxy.wolt.com/menu/menu-images/64465b2dd05ba1f58e6fe729/800b69f2-e28c-11ed-9ccf-5e52766e94e3_negazirana_voda_rosa_0_5l__1_.jpeg",
+        "desc": ""
+    },
+    "item_38": {
+        "key": "next-joy-narandza-0.5l",
+        "name": "Next joy narandža 0.5l",
+        "img": "https://imageproxy.wolt.com/menu/menu-images/64465b2dd05ba1f58e6fe729/8cd8d340-e28c-11ed-9a1f-0e504ffbc1a6_321089176_1l__1_.jpeg",
+        "desc": ""
+    },
+    "item_39": {
+        "key": "ultra-energy-0.25l",
+        "name": "Ultra energy 0.25l",
+        "img": "https://imageproxy.wolt.com/menu/menu-images/64465b2dd05ba1f58e6fe729/96bff83e-e28c-11ed-b141-ca0bc6c86750_ultra_energy_250ml_1004700_large__1_.jpeg",
+        "desc": ""
+    },
+    "item_40": {
+        "key": "schweppes-bitter-lemon-0.5l",
+        "name": "Schweppes bitter lemon 0.5l",
+        "img": "https://imageproxy.wolt.com/menu/menu-images/64465b2dd05ba1f58e6fe729/b8f5e7c4-e28c-11ed-8aa5-ca0bc6c86750_biter_05__1_.jpeg",
+        "desc": ""
+    }
+}

@@ -1,0 +1,21 @@
+{
+    "url": "https://www.google.com/maps/place/Gyros+Fani/@43.3184679,21.906728,17z/data=!3m1!4b1!4m6!3m5!1s0x4755b15264f621af:0x26b3a1b7684247af!8m2!3d43.3184679!4d21.9093029!16s%2Fg%2F11ssfy2t81?entry=ttu&g_ep=EgoyMDI2MDEyNS4wIKXMDSoKLDEwMDc5MjA2OUgBUAM%3D",
+    "name": "Gyros Fani",
+    "address": "Bulevar Dr Zorana Đinđića 42a, Niš 18000",
+    "phone": "061 4676897",
+    "email": null,
+    "openingHours": {
+        "Wednesday": "10:30AM-10PM",
+        "Thursday": "10:30AM-10PM",
+        "Friday": "10:30AM-10PM",
+        "Saturday": "1:30-9:30PM",
+        "Sunday": "2-11PM",
+        "Monday": "10:30AM-10PM",
+        "Tuesday": "10:30AM-10PM"
+    },
+    "wolt": "https://wolt.com/sr/srb/nis/restaurant/gyros-fani",
+    "glovo": "https://glovoapp.com/sr/rs/nis/stores/gyros-fani-nis",
+    "mister-d": "https://misterd.rs/place/gyros-fani-dostava",
+    "instagram": "",
+    "facebook": ""
+}
